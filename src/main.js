@@ -1,4 +1,3 @@
-import { gsap } from "https://cdn.jsdelivr.net/npm/gsap@3/+esm";
 import "./style.css";
 
 document.getElementById("otter-on-back").addEventListener("click", () => {
